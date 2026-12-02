@@ -12,6 +12,7 @@ $stagiaires = $pdo->query($query)->fetchAll(PDO::FETCH_ASSOC);
 </head>
 
 <body>
+    <a href="add.php">Add Intern</a>
     <table>
         <thead>
             <tr>
