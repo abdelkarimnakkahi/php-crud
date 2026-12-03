@@ -36,7 +36,7 @@ $stagiaires = $pdo->query($query)->fetchAll(PDO::FETCH_ASSOC);
                         <form action="delete.php" method="post">
                             <input type="button" value="Delete">
                         </form>
-                        <a href="edit.php">Edit</a>
+                        <a href="edit.php?id=<?= $stagiaire["id"] ?>">Edit</a>
                     </td>
                 </tr>
             <?php endforeach ?>
